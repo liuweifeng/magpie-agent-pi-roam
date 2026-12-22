@@ -9,6 +9,7 @@
 export const agent = {
   id: "piroam",
   name: "Pi Roam",
+  icon: "https://radius.earendil.com/assets/pi/favicon.svg",
   config: "~/.config/pi/server/default/models.json",
   format: "json",
   // Only write providers.magpie; keep the user's own providers beside it and
