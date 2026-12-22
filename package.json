@@ -1,0 +1,10 @@
+{
+  "name": "magpie-agent-piroam",
+  "version": "0.1.0",
+  "description": "Pi Roam as a Magpie agent: keeps Magpie's models in Pi Roam's models.json",
+  "type": "module",
+  "keywords": ["magpie", "magpie-agent", "pi-roam"],
+  "license": "MIT",
+  "files": ["piroam.agent.js", "README.md", "LICENSE"],
+  "magpie": { "agent": "./piroam.agent.js" }
+}
