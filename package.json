@@ -23,6 +23,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/liuweifeng/magpie-agent-pi-roam"
+    "url": "git+https://github.com/liuweifeng/magpie-agent-pi-roam.git"
+  },
+  "author": "Liu Weifeng",
+  "homepage": "https://github.com/liuweifeng/magpie-agent-pi-roam#readme",
+  "bugs": {
+    "url": "https://github.com/liuweifeng/magpie-agent-pi-roam/issues"
+  },
+  "scripts": {
+    "check": "node --check pi-roam.agent.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
