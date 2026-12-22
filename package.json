@@ -1,10 +1,28 @@
 {
-  "name": "magpie-agent-piroam",
+  "name": "magpie-agent-pi-roam",
   "version": "0.1.0",
   "description": "Pi Roam as a Magpie agent: keeps Magpie's models in Pi Roam's models.json",
   "type": "module",
-  "keywords": ["magpie", "magpie-agent", "pi-roam"],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-agent",
+    "pi-roam",
+    "pi",
+    "earendil",
+    "llm-gateway"
+  ],
   "license": "MIT",
-  "files": ["piroam.agent.js", "README.md", "LICENSE"],
-  "magpie": { "agent": "./piroam.agent.js" }
+  "files": [
+    "pi-roam.agent.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "magpie": {
+    "agent": "./pi-roam.agent.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liuweifeng/magpie-agent-pi-roam"
+  }
 }

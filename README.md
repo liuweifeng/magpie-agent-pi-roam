@@ -1,4 +1,4 @@
-# magpie-agent-piroam
+# magpie-agent-pi-roam
 
 A [Magpie](https://usemagpie.ai/) agent plugin for [Pi Roam](https://docs.earendil.com/pi/latest/roam).
 
@@ -6,8 +6,16 @@ Pi Roam's compatible model providers have no model catalog of their own: models 
 
 ## Install
 
+From GitHub:
+
 ```bash
-magpie plugin add /path/to/magpie-agent-piroam
+magpie plugin add github:liuweifeng/magpie-agent-pi-roam
+```
+
+Or from a local clone:
+
+```bash
+magpie plugin add /path/to/magpie-agent-pi-roam
 ```
 
 Then open Magpie's Agents page and connect **Pi Roam**. Magpie writes `providers.magpie` into:
@@ -30,6 +38,10 @@ If models do not appear immediately, restart Pi Roam or reopen its model picker.
 
 - The provider uses `openai-completions` against Magpie's `/v1` gateway and Magpie's per-agent gateway key.
 - This is a minimal first version: model entries contain `id` and `name`; richer metadata (context window, reasoning, cost) can be added after validating Pi Roam's model schema.
+
+## Topics
+
+Magpie `magpie-plugin` · `magpie-agent` · Pi Roam `pi-roam` · Earendil `earendil` · `magpie` · `llm-gateway`
 
 ## License
 

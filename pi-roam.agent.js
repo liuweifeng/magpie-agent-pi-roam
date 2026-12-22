@@ -7,7 +7,7 @@
 // and leaves every other provider the user configured untouched.
 
 export const agent = {
-  id: "piroam",
+  id: "pi-roam",
   name: "Pi Roam",
   icon: "https://radius.earendil.com/assets/pi/favicon.svg",
   config: "~/.config/pi/server/default/models.json",
