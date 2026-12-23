@@ -1,7 +1,7 @@
 {
   "name": "magpie-agent-pi-roam",
-  "version": "0.1.0",
-  "description": "Pi Roam as a Magpie agent: keeps Magpie's models in Pi Roam's models.json",
+  "version": "0.2.0",
+  "description": "Pi Roam as a Magpie agent: syncs Magpie models with context window, output limit, image input, thinking levels and prices to Pi Roam",
   "type": "module",
   "keywords": [
     "magpie",
@@ -19,6 +19,12 @@
     "LICENSE"
   ],
   "magpie": {
+    "name": "Pi Roam",
+    "summary": {
+      "en": "Sync Magpie models to Pi Roam on macOS with each model's context window, output limit, image support, thinking levels and prices.",
+      "zh": "将 Magpie 模型同步到 macOS 版 Pi Roam，按模型设置上下文窗口、输出上限、图片输入、推理档位和价格。"
+    },
+    "icon": "https://radius.earendil.com/assets/pi/favicon.svg",
     "agent": "./pi-roam.agent.js"
   },
   "repository": {
@@ -35,6 +41,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
